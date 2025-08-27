@@ -1,0 +1,5 @@
+DirectoryIndex index.html
+
+<FilesMatch "\.(html|css|js|jpg|jpeg|png|gif)$">
+    Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
